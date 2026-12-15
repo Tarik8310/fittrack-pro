@@ -1,7 +1,5 @@
-package com.fittrack;
+package com.fittrack.model;
 
-import com.fittrack.model.ExerciceSimple;
-import com.fittrack.model.SeanceSimple;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.BeforeEach;
 import java.time.LocalDate;
